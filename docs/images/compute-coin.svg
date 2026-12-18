@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="414" viewBox="0 0 1120 414" role="img" aria-labelledby="title desc" lang="zh-Hant">
+  <title id="title">一枚算力幣可以租用多少資源？</title>
+  <desc id="desc">以同一種資源規格比較。全網有一百份時，一枚租一份一百秒，每小時三十六枚。全網有兩百份時，一枚租一份兩百秒，每小時十八枚。每十秒畫一格。</desc>
+  <defs>
+    <style>
+      text{font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;fill:#102c47}
+      .big{font-size:30px;font-weight:700}
+      .body{font-size:23px;font-weight:600}
+      .small{font-size:20px;fill:#415b73}
+      .number{font-size:29px;font-weight:700;fill:#0a706a}
+    </style>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffda76"/><stop offset="1" stop-color="#ff9a23"/></linearGradient>
+    <rect id="slice" width="21" height="38" rx="4"/>
+    <g id="ten">
+      <use xlink:href="#slice"/><use xlink:href="#slice" x="25"/><use xlink:href="#slice" x="50"/><use xlink:href="#slice" x="75"/><use xlink:href="#slice" x="100"/>
+      <use xlink:href="#slice" x="125"/><use xlink:href="#slice" x="150"/><use xlink:href="#slice" x="175"/><use xlink:href="#slice" x="200"/><use xlink:href="#slice" x="225"/>
+    </g>
+    <g id="twenty"><use xlink:href="#ten"/><use xlink:href="#ten" x="250"/></g>
+  </defs>
+  <rect x="1" y="1" width="1118" height="412" rx="22" fill="#f7fbff" stroke="#d6e4ee" stroke-width="2"/>
+  <g transform="translate(64 55) scale(1.15)">
+    <circle r="23" fill="#a2581b" cy="3"/><circle r="23" fill="url(#sun)" stroke="#e5941e" stroke-width="1.4"/>
+    <circle r="17" fill="none" stroke="#b96c1e" stroke-width="1.6"/>
+    <path d="M0-10 10-5 0 0-10-5Zm-10 11L0 6 10 1M-10 7 0 12l10-5" fill="none" stroke="#744315" stroke-width="2.6" stroke-linejoin="round"/>
+  </g>
+  <text x="111" y="66" class="big">1 枚算力幣 ＝ 全網運行 1 秒的費用</text>
+  <text x="1076" y="63" text-anchor="end" class="small">以租用相同規格的 1 份資源為例</text>
+  <path d="M40 105h1040M40 245h1040M40 334h1040" stroke="#d0e0ed" stroke-width="1.5"/>
+  <g class="small">
+    <text class="small" x="47" y="146">全網有效供給</text>
+    <text class="small" x="245" y="146">1 枚可租用的時間</text>
+    <text class="small" x="1069" y="146" text-anchor="end">租用 1 小時的費用</text>
+  </g>
+  <g text-anchor="start">
+    <text x="46" y="212" class="big">100 份</text>
+    <text x="46" y="302" class="big">200 份</text>
+    <use xlink:href="#twenty" x="246" y="182" fill="#e0eaf4"/>
+    <use xlink:href="#ten" x="246" y="182" fill="#207a98"/>
+    <use xlink:href="#twenty" x="246" y="272" fill="#09867f"/>
+    <text x="771" y="212" class="number" style="fill:#196682">100 秒</text>
+    <text x="771" y="302" class="number">200 秒</text>
+  </g>
+  <path d="M908 169v153" stroke="#d0e0ed" stroke-width="1.5"/>
+  <text x="1066" y="212" class="big" text-anchor="end">36 枚</text>
+  <text x="1066" y="302" class="big" text-anchor="end">18 枚</text>
+  <rect x="47" y="365" width="15" height="21" rx="3" fill="#09867f"/>
+  <text class="small" x="75" y="383">每格 10 秒</text>
+  <text x="1073" y="384" text-anchor="end" class="body">全網有效供給加倍，同一枚算力幣可租用的時間也加倍。</text>
+</svg>
