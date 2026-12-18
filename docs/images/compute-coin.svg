@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="414" viewBox="0 0 1120 414" role="img" aria-labelledby="title desc" lang="zh-Hant">
-  <title id="title">一枚算力幣可以租用多少資源？</title>
-  <desc id="desc">以同一種資源規格比較。全網有一百份時，一枚租一份一百秒，每小時三十六枚。全網有兩百份時，一枚租一份兩百秒，每小時十八枚。每十秒畫一格。</desc>
+  <title id="title">1 BOLT 可以租用多少資源？</title>
+  <desc id="desc">以同一種規格比較。全網有 100 份時，1 BOLT 可租一份 100 秒，每小時 36 BOLT。全網有 200 份時，1 BOLT 可租一份 200 秒，每小時 18 BOLT。每十秒畫一格。</desc>
   <defs>
     <style>
       text{font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;fill:#102c47}
@@ -23,12 +23,12 @@
     <circle r="17" fill="none" stroke="#b96c1e" stroke-width="1.6"/>
     <path d="M0-10 10-5 0 0-10-5Zm-10 11L0 6 10 1M-10 7 0 12l10-5" fill="none" stroke="#744315" stroke-width="2.6" stroke-linejoin="round"/>
   </g>
-  <text x="111" y="66" class="big">1 枚算力幣 ＝ 全網運行 1 秒的費用</text>
+  <text x="111" y="66" class="big">1 BOLT（算力幣）＝ 全網運行 1 秒的費用</text>
   <text x="1076" y="63" text-anchor="end" class="small">以租用相同規格的 1 份資源為例</text>
   <path d="M40 105h1040M40 245h1040M40 334h1040" stroke="#d0e0ed" stroke-width="1.5"/>
   <g class="small">
     <text class="small" x="47" y="146">全網有效供給</text>
-    <text class="small" x="245" y="146">1 枚可租用的時間</text>
+    <text class="small" x="245" y="146">1 BOLT 可租用的時間</text>
     <text class="small" x="1069" y="146" text-anchor="end">租用 1 小時的費用</text>
   </g>
   <g text-anchor="start">
@@ -41,9 +41,9 @@
     <text x="771" y="302" class="number">200 秒</text>
   </g>
   <path d="M908 169v153" stroke="#d0e0ed" stroke-width="1.5"/>
-  <text x="1066" y="212" class="big" text-anchor="end">36 枚</text>
-  <text x="1066" y="302" class="big" text-anchor="end">18 枚</text>
+  <text x="1066" y="212" class="big" text-anchor="end">36 BOLT</text>
+  <text x="1066" y="302" class="big" text-anchor="end">18 BOLT</text>
   <rect x="47" y="365" width="15" height="21" rx="3" fill="#09867f"/>
   <text class="small" x="75" y="383">每格 10 秒</text>
-  <text x="1073" y="384" text-anchor="end" class="body">全網有效供給加倍，同一枚算力幣可租用的時間也加倍。</text>
+  <text x="1073" y="384" text-anchor="end" class="body">全網有效供給加倍，1 BOLT 可租用的時間也加倍。</text>
 </svg>

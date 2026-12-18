@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="404" viewBox="0 0 1120 404" role="img" aria-labelledby="title desc" lang="zh-Hant">
-  <title id="title">iSunCloud AIHub 如何自主完成模型訓練和部署</title>
-  <desc id="desc">以客服工單分類為例，指定資料和目標後，AIHub 擬定計畫，在預算內訓練與調整。獨立測試準確率達 92% 且已核准才部署成 API。未達標或訓練預算用盡時，保留舊版並回報。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="462" viewBox="0 0 1200 462" role="img" aria-labelledby="title desc" lang="zh-Hant">
+  <title id="title">iSunCloud AIHub 如何從文件建立知識庫與專屬模型</title>
+  <desc id="desc">通過授權和檔案檢查後，建立向量索引與有來源的圖譜。查詢只需更新知識庫。微調時，教練模型從訓練資料生成例題，經審核後交給 GPU Runner，獨立驗收並核准後才部署。</desc>
   <defs>
     <style>
       text{font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;fill:#102c47}
@@ -13,60 +13,74 @@
     </style>
     <linearGradient id="header" x2="1" y2="0"><stop stop-color="#0b203c"/><stop offset="1" stop-color="#13425a"/></linearGradient>
   </defs>
-  <rect x="1" y="1" width="1118" height="402" rx="22" fill="#f7fbff" stroke="#d6e4ee" stroke-width="2"/>
-  <path d="M0 22Q0 0 22 0h1076q22 0 22 22v63H0Z" fill="url(#header)"/>
+  <rect x="1" y="1" width="1198" height="460" rx="22" fill="#f7fbff" stroke="#d6e4ee" stroke-width="2"/>
+  <path d="M0 22Q0 0 22 0h1156q22 0 22 22v63H0Z" fill="url(#header)"/>
   <text x="39" y="55" class="title" style="fill:white">iSunCloud AIHub</text>
-  <text x="1080" y="53" text-anchor="end" style="fill:#daf6ff;font-size:22px">客服工單分類模型　／　訓練預算上限 30 枚算力幣</text>
+  <text x="1160" y="53" text-anchor="end" style="fill:#daf6ff;font-size:22px">客服工單分流　／　從原始資料到私有模型</text>
   <g class="arrow">
-    <path d="M176 169h95m-10-8 11 8-11 8m130-8h95m-10-8 11 8-11 8m130-8h95m-10-8 11 8-11 8m130-8h95m-10-8 11 8-11 8"/>
+    <path d="M158 169h84m-10-8 10 8-10 8"/>
+    <path d="M358 169h84m-10-8 10 8-10 8"/>
+    <path d="M558 169h84m-10-8 10 8-10 8"/>
+    <path d="M758 169h84m-10-8 10 8-10 8"/>
+    <path d="M958 169h84m-10-8 10 8-10 8"/>
   </g>
   <g fill="#e0eff9">
-    <circle cx="118" cy="169" r="49"/><circle cx="333" cy="169" r="49"/><circle cx="548" cy="169" r="49"/>
-    <circle cx="763" cy="169" r="49" fill="#fff0c9"/><circle cx="978" cy="169" r="49" fill="#d3f4ee"/>
+    <circle cx="100" cy="169" r="49"/>
+    <circle cx="300" cy="169" r="49"/>
+    <circle cx="500" cy="169" r="49" fill="#fff0c9"/>
+    <circle cx="700" cy="169" r="49"/>
+    <circle cx="900" cy="169" r="49"/>
+    <circle cx="1100" cy="169" r="49" fill="#d3f4ee"/>
   </g>
   <g class="icon">
     <!-- Labelled training data -->
-    <g transform="translate(118 169)">
+    <g transform="translate(100 169)">
       <path d="M-25-17v34a25 9 0 0 0 50 0v-34"/>
       <ellipse cy="-17" rx="25" ry="9"/>
       <path d="M-25 0a25 9 0 0 0 50 0" fill="none"/>
       <circle cx="19" cy="15" r="14" fill="#0d807d" stroke="#f7fbff" stroke-width="2"/>
       <path d="m13 15 4 4 8-9" stroke="#fff" fill="none"/>
     </g>
-    <!-- Training plan -->
-    <g transform="translate(333 169)">
+    <g transform="translate(300 169)">
+      <path d="M-21-17 4-24 23-4 11 22 -18 13Z M-21-17 11 22 M-18 13 23-4" fill="none"/>
+      <circle cx="-21" cy="-17" r="7"/><circle cx="4" cy="-24" r="7" fill="#73dcca"/><circle cx="23" cy="-4" r="7"/><circle cx="11" cy="22" r="7" fill="#73dcca"/><circle cx="-18" cy="13" r="7"/>
+    </g>
+    <g transform="translate(500 169)">
       <rect x="-22" y="-26" width="44" height="54" rx="5"/>
       <rect x="-10" y="-30" width="20" height="10" rx="4" fill="#73dcca"/>
       <path class="teal" d="m-14-6 4 4 7-9m-11 21 4 4 7-9"/><path d="M4-6h10M4 10h10"/>
     </g>
     <!-- GPU -->
-    <g transform="translate(548 169)">
+    <g transform="translate(700 169)">
       <rect x="-23" y="-23" width="46" height="46" rx="6"/>
       <path d="M-12-31v8m12-8v8m12-8v8m-24 46v8m12-8v8m12-8v8m-43-43h8m-8 12h8m-8 12h8m46-24h8m-8 12h8m-8 12h8"/>
       <rect x="-12" y="-12" width="24" height="24" rx="3" fill="#86e1d3" stroke="#0a7d79"/>
     </g>
     <!-- Independent evaluation -->
-    <g transform="translate(763 169)">
+    <g transform="translate(900 169)">
       <circle cx="-5" cy="-5" r="22"/><path d="m11 11 16 16" stroke-width="6"/>
       <path class="teal" d="m-16-5 8 8 14-16" stroke-width="4"/>
     </g>
     <!-- Inference service -->
-    <g transform="translate(978 169)">
+    <g transform="translate(1100 169)">
       <rect x="-31" y="-24" width="62" height="48" rx="6"/>
       <path d="M-31-11h62M-22-18h1m7 0h1"/>
       <path class="teal" d="m-12 0-8 7 8 7m24-14 8 7-8 7M3-2l-6 18"/>
     </g>
   </g>
   <g text-anchor="middle">
-    <text x="118" y="259" class="step">指定目標</text><text x="118" y="291" class="note">授權工單資料</text>
-    <text x="333" y="259" class="step">自主規劃</text><text x="333" y="291" class="note">選模型、估費用</text>
-    <text x="548" y="259" class="step">GPU 訓練</text><text x="548" y="291" class="note">驗證、調整、續跑</text>
-    <text x="763" y="259" class="step">獨立測試</text><text x="763" y="291" class="note">準確率 ≥ 92%</text>
-    <text x="978" y="259" class="step">部署 API</text><text x="978" y="291" class="note">依授權上線並監控</text>
+    <text x="100" y="258" class="step">上傳與分組</text><text x="100" y="291" class="note">文件、表格、影音</text>
+    <text x="300" y="258" class="step">向量與圖譜</text><text x="300" y="291" class="note">追溯片段與關係</text>
+    <text x="500" y="258" class="step">教練模型</text><text x="500" y="291" class="note">出題、標註、覆核</text>
+    <text x="700" y="258" class="step">GPU Runner</text><text x="700" y="291" class="note">訓練或微調</text>
+    <text x="900" y="258" class="step">獨立測試</text><text x="900" y="291" class="note">檢查各類誤判</text>
+    <text x="1100" y="258" class="step">私有 API</text><text x="1100" y="291" class="note">核准後部署</text>
   </g>
-  <path d="M40 321h1040" stroke="#d0e0ed" stroke-width="1.5"/>
-  <g transform="translate(57 362)">
-    <circle r="16" fill="#ffca68"/><path d="M-4-6V6M4-6V6" stroke="#744315" stroke-width="4" stroke-linecap="round"/>
-  </g>
-  <text x="88" y="370" style="font-size:21px;font-weight:600">未達標或預算不足時，停止訓練並交付報告，現有服務繼續使用原版本。</text>
+  <path d="M36 321H1164" stroke="#d0e0ed" stroke-width="2"/>
+  <rect x="34" y="343" width="482" height="94" rx="10" fill="#e2f3f6"/>
+  <rect x="534" y="343" width="632" height="94" rx="10" fill="#e9edf9"/>
+  <text class="step" x="55" y="378" style="fill:#046069;font-size:22px">只要查詢時</text>
+  <text class="note" x="55" y="412">更新索引與圖譜，回答附原文位置。</text>
+  <text class="step" x="556" y="378" style="fill:#373d78;font-size:22px">需要訓練時</text>
+  <text class="note" x="556" y="412">示例預算為資料準備 2 BOLT、訓練與評估 30 BOLT。推論另計。</text>
 </svg>

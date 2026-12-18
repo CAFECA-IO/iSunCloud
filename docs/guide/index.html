@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#040810">
+  <meta name="description" content="探索 iSunCloud 全球節點，模擬加入 Runner、算力幣 BOLT 試算、VPS、Storage、Deploy 與 AIHub 操作。">
+  <title>iSunCloud · 互動導覽</title>
+  <link rel="icon" href="isuncloud.svg">
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="network-data.js"></script>
+  <script defer src="globe.js"></script>
+  <script defer src="art.js"></script>
+  <script defer src="training.js"></script>
+  <script defer src="guide.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳至主要內容</a>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="#home" aria-label="iSunCloud 首頁"><img src="isuncloud.svg" alt="" width="38" height="38">iSunCloud</a>
+      <span class="mode">互動導覽</span>
+      <nav aria-label="服務導覽" id="nav">
+        <a href="#network">全球節點</a><a href="#coin">算力幣</a><a href="#vps">VPS</a>
+        <a href="#storage">Storage</a><a href="#deploy">Deploy</a><a href="#aihub">AIHub</a>
+      </nav>
+      <a href="#join" class="joinlink">加入網路 <span>↗</span></a>
+      <button type="button" id="menu" aria-expanded="false" aria-controls="nav" aria-label="導覽選單"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h20M2 12h20M2 18h20" stroke="currentColor" stroke-width="2"/></svg></button>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1">
+    <noscript>本導覽需要 JavaScript。也可閱讀<a href="../guide.md">七項功能的圖文說明</a>。</noscript>
+  </main>
+  <footer class="wrap">
+    <span>iSunCloud　·　所有操作僅供示範，不會連接主機、建立訂單或扣款。</span>
+    <div><button type="button" id="sourceHelp">資料與試算依據</button><a href="https://isuncloud.com" target="_blank" rel="noopener noreferrer">官方網站 ↗</a></div>
+  </footer>
+  <dialog id="info" aria-labelledby="infoTitle">
+    <form method="dialog"><button aria-label="關閉說明" class="close">×</button></form>
+    <div class="overline">DATA SOURCE</div>
+    <h2 id="infoTitle">資料與試算依據</h2>
+    <p id="observed"></p>
+    <p>官網程式會加入模擬節點，地點也可能由程式分配。地球上的連線為示意，地點代表統計區，並非個別主機位置。這些資料不能用來判定可租庫存、可用率或資料落地位置。</p>
+    <p>運算效能以 TFLOPS 表示，記憶體採 GB，儲存採 TB。官網沒有提供可核實的 vCPU 數、GPU 型號或可用頻寬。請將服務頁的硬體、租期與費用視為獨立範例。</p>
+    <p>iSunCloud 的算力幣是 Boltchain 的 BOLT。1 BOLT 代表全網運行 1 秒的費用。試算按租用份額占全網有效份額的比例計算。示範服務採全網 3,600 份，租用 1 份每小時 1 BOLT。份額權重與平台費率尚未定案。</p>
+    <p>這是離線操作導覽，重新整理會清除模擬狀態。請勿輸入真實憑證。<a href="https://isuncloud.com/api/v1/nodes" target="_blank" rel="noopener noreferrer">官網節點資料來源 ↗</a></p>
+  </dialog>
+</body>
+</html>

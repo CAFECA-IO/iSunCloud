@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="532" viewBox="0 0 1120 532" role="img" aria-labelledby="title desc" lang="zh-Hant">
   <title id="title">iSunCloud 算力共享網路</title>
-  <desc id="desc">個人電腦、伺服器與 GPU 工作站成為 Runner，平台媒合 VPS、CI/CD 與 AIHub 工作。Boltchain 登記節點、租約和收據。租用者支付算力幣，提供者按交付取得算力幣。</desc>
+  <desc id="desc">個人電腦、伺服器與 GPU 工作站成為 Runner，平台媒合 VPS、Storage、Deploy 與 AIHub 工作。Boltchain 登記節點、租約和收據。算力幣是 BOLT。租用者支付 BOLT，提供者按交付取得 BOLT。</desc>
   <defs>
     <linearGradient id="night" x2="1" y2="1">
       <stop stop-color="#0a1a33"/><stop offset="1" stop-color="#102b44"/>
@@ -46,10 +46,10 @@
   </g>
   <g class="wires">
     <path d="M288 148h19q17 0 27 17l32 53q9 15 28 15M288 233h139M288 318h19q17 0 27-17l32-53q9-15 28-15"/>
-    <path d="M692 233h123M726 233q19 0 28-15l32-53q10-17 27-17h2M726 233q19 0 28 15l32 53q10 17 27 17h2"/>
-    <path d="m416 225 12 8-12 8m388-101 12 8-12 8m0 69 12 8-12 8m0 69 12 8-12 8"/>
+    <path d="M692 233H720C763 233 755 125 815 125M720 233C765 233 772 196 815 196M720 233C765 233 772 267 815 267M720 233C763 233 755 338 815 338"/>
+    <path d="M416 225l12 8-12 8M804 117l12 8-12 8M804 188l12 8-12 8M804 259l12 8-12 8M804 330l12 8-12 8"/>
     <g fill="#102a47"><circle cx="288" cy="148" r="4.5"/><circle cx="288" cy="233" r="4.5"/><circle cx="288" cy="318" r="4.5"/></g>
-    <circle cx="345" cy="183" r="4" fill="#76faf0"/><circle cx="766" cy="271" r="4" fill="#76faf0"/>
+    <circle cx="345" cy="183" r="4" fill="#76faf0"/><circle cx="759" cy="245" r="4" fill="#76faf0"/>
   </g>
   <!-- Host computers -->
   <g class="icon">
@@ -90,30 +90,35 @@
   <text class="sub" x="560" y="394" text-anchor="middle">Boltchain 記錄節點、租約與收據</text>
   <!-- Workloads -->
   <g class="icon">
-    <g transform="translate(843 122)">
+    <g transform="translate(843 100)">
       <rect width="61" height="50" rx="6"/><path d="M0 13h61"/><path class="mint" d="m13 23 8 8-8 8m16 0h15" fill="none"/>
     </g>
-    <g transform="translate(847 207)">
+    <g transform="translate(873 196)">
+      <path d="M-26-16v32a26 9 0 0 0 52 0V-16"/>
+      <ellipse cy="-16" rx="26" ry="9"/>
+      <path class="mint" d="M-26 0a26 9 0 0 0 52 0" fill="none"/>
+    </g>
+    <g transform="translate(847 241)">
       <path d="M9 7v37m0-9c0-18 34-5 34-23" fill="none"/>
       <circle cx="9" cy="6" r="6"/><circle cx="9" cy="46" r="6"/><circle cx="43" cy="7" r="6" class="mint"/>
       <path d="m31 40 7 7 14-16" class="mint" fill="none"/>
     </g>
-    <g transform="translate(873 318)">
+    <g transform="translate(873 338)">
       <rect x="-21" y="-21" width="42" height="42" rx="6"/>
       <path d="M-10-28v7M0-28v7m10-7v7m-20 42v7M0 21v7m10-7v7m-38-38h7m-7 10h7m-7 10h7m42-20h7m-7 10h7m-7 10h7"/>
       <path d="M0-12 4-4 12 0 4 4 0 12-4 4-12 0-4-4Z" class="mint"/>
     </g>
   </g>
   <g class="label">
-    <text x="927" y="144">VPS</text><text x="927" y="229">CI/CD</text><text x="927" y="314">AIHub</text>
+    <text x="927" y="121">VPS</text><text x="927" y="192">Storage</text><text x="927" y="263">Deploy</text><text x="927" y="334">AIHub</text>
   </g>
   <g class="sub">
-    <text class="sub" x="927" y="170">虛擬主機</text><text class="sub" x="927" y="255">自動部署</text><text class="sub" x="927" y="340">訓練與推論</text>
+    <text class="sub" x="927" y="146">虛擬主機</text><text class="sub" x="927" y="217">物件儲存</text><text class="sub" x="927" y="288">CI/CD 自動部署</text><text class="sub" x="927" y="359">訓練與推論</text>
     <text class="sub" x="944" y="394" text-anchor="middle">依規格與時間付費</text>
   </g>
   <!-- Rental payments travel back to the providers. -->
   <path d="M48 422h1024" stroke="#37536a"/>
-  <g class="gold"><text class="gold" x="177" y="485">獲得算力幣</text><text class="gold" x="944" y="485">支付算力幣</text></g>
+  <g class="gold"><text class="gold" x="177" y="485">獲得 BOLT</text><text class="gold" x="944" y="485">支付 BOLT</text></g>
   <path d="M845 477H606m-92 0H274m11-8-12 8 12 8m337-16-12 8 12 8" stroke="#fabe56" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
   <use xlink:href="#coin" x="560" y="476"/>
 </svg>
